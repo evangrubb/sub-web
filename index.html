@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自建订阅源</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#222}
+  code{background:#f2f2f2;padding:.15em .4em;border-radius:4px;font-size:.95em}
+  .box{background:#f7f9fc;border:1px solid #dde3ea;border-radius:8px;padding:1rem 1.2rem;margin:1rem 0}
+  h1{font-size:1.5rem}
+  .muted{color:#777;font-size:.9em}
+</style>
+</head>
+<body>
+<h1>自建代理订阅</h1>
+<p>本订阅由本地流水线从多个公开源抓取、去重、经 mihomo 实测筛选后发布,仅含当时可用节点。</p>
+
+<div class="box">
+  <strong>订阅地址</strong>
+  <p>通用客户端(v2rayN / Shadowrocket / NekoBox / sing-box):</p>
+  <p><code id="u1"></code></p>
+  <p>mihomo / Clash Meta front provider:</p>
+  <p><code id="u2"></code></p>
+</div>
+
+<div class="box">
+  <strong>说明</strong>
+  <ul>
+    <li>免费节点存活时间短,建议每天重新拉取订阅;</li>
+    <li>节点经 <code>generate_204</code> 实测通过才收录,但仍可能随时失效;</li>
+    <li>仅供学习交流使用。</li>
+  </ul>
+</div>
+
+<p class="muted" id="meta"></p>
+<script>
+  const base = location.origin;
+  document.getElementById('u1').textContent = base + '/subscribe.txt';
+  document.getElementById('u2').textContent = base + '/front.yaml';
+  fetch('meta.json').then(r => r.ok ? r.json() : null).then(m => {
+    if (m) document.getElementById('meta').textContent =
+      `生成时间: ${m.built_at} · 节点数: ${m.count} · 类型: ${JSON.stringify(m.types)}`;
+  }).catch(() => {});
+</script>
+</body>
+</html>
