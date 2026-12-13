@@ -13232,14 +13232,3 @@ proxies:
     servername: "www.netapp.com"
     reality-opts: {"public-key": "xNJRgRb-n678kWWzb7LbRoZGeNZR3GFPmcDfVds7FSc", "short-id": "d5301dbe"}
     network: "tcp"
-  - name: "vless-136.148.214.36-443"
-    type: "vless"
-    server: "136.148.214.36"
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    udp: true
-    client-fingerprint: "firefox"
-    tls: true
-    servername: "6d0d3ct.se5.h1clayd.shop"
-    reality-opts: {"public-key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k", "short-id": "5d790b096b251cd7"}
-    network: "tcp"
