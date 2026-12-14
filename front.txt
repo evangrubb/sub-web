@@ -14185,15 +14185,11 @@ proxies:
     servername: "senflarelink-node-6fsn9b.pages.dev"
     network: "ws"
     ws-opts: {"path": "/", "headers": {"Host": "senflarelink-node-6fsn9b.pages.dev"}}
-  - name: "vless-109.66.98.63-443"
-    type: "vless"
-    server: "109.66.98.63"
-    port: 443
-    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+  - name: "hysteria2-gcmmyo11e.hk-node.552213.xyz-30000"
+    type: "hysteria2"
+    server: "gcmmyo11e.hk-node.552213.xyz"
+    port: 30000
+    password: "604e63be-a4bc-45da-a6c0-d7910f304f2f"
     udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "firefox"
-    tls: true
-    servername: "33999at.de22.hopnode.icu"
-    reality-opts: {"public-key": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q", "short-id": "217d9020b82aa769"}
-    network: "tcp"
+    sni: "hk-ssl.552213.xyz"
+    skip-cert-verify: true

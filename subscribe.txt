@@ -1449,4 +1449,4 @@ vless://43da38b6-16fa-47ee-a872-c225f6d7121c@104.16.246.188:443?type=ws&security
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@138.128.193.148:443?type=ws&security=tls&sni=senflarelink-node-qzvkhg.pages.dev&fp=chrome&path=%2F&host=senflarelink-node-qzvkhg.pages.dev#vless-138.128.193.148-443
 vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443?type=tcp&security=tls&sni=www.microsoft.com&fp=chrome#vless-199.102.217.41-443
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@104.16.249.246:443?type=ws&security=tls&sni=senflarelink-node-6fsn9b.pages.dev&fp=chrome&path=%2F&host=senflarelink-node-6fsn9b.pages.dev#vless-104.16.249.246-443
-vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.63:443?type=tcp&flow=xtls-rprx-vision&security=reality&sni=33999at.de22.hopnode.icu&fp=firefox&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769#vless-109.66.98.63-443
+hysteria2://604e63be-a4bc-45da-a6c0-d7910f304f2f@gcmmyo11e.hk-node.552213.xyz:30000?sni=hk-ssl.552213.xyz&insecure=1#hysteria2-gcmmyo11e.hk-node.552213.xyz-30000
