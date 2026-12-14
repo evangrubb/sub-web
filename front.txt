@@ -14482,11 +14482,3 @@ proxies:
     servername: "senflarelink-node-6fsn9b.pages.dev"
     network: "ws"
     ws-opts: {"path": "/", "headers": {"Host": "senflarelink-node-6fsn9b.pages.dev"}}
-  - name: "hysteria2-gcmmyo11e.hk-node.552213.xyz-30000"
-    type: "hysteria2"
-    server: "gcmmyo11e.hk-node.552213.xyz"
-    port: 30000
-    password: "604e63be-a4bc-45da-a6c0-d7910f304f2f"
-    udp: true
-    sni: "hk-ssl.552213.xyz"
-    skip-cert-verify: true

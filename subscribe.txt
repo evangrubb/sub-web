@@ -1479,4 +1479,3 @@ vless://43da38b6-16fa-47ee-a872-c225f6d7121c@138.128.193.148:443?type=ws&securit
 vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443?type=tcp&security=tls&sni=www.microsoft.com&fp=chrome#vless-199.102.217.41-443
 vless://1b777abb-e104-408e-b2a0-db3a38f433e4@216.144.233.50:23103?type=tcp&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=chrome&pbk=8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw&sid=68fe8b46be07cec2#vless-216.144.233.50-23103
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@104.16.249.246:443?type=ws&security=tls&sni=senflarelink-node-6fsn9b.pages.dev&fp=chrome&path=%2F&host=senflarelink-node-6fsn9b.pages.dev#vless-104.16.249.246-443
-hysteria2://604e63be-a4bc-45da-a6c0-d7910f304f2f@gcmmyo11e.hk-node.552213.xyz:30000?sni=hk-ssl.552213.xyz&insecure=1#hysteria2-gcmmyo11e.hk-node.552213.xyz-30000
