@@ -10389,18 +10389,6 @@ proxies:
     servername: "www.apple.com"
     reality-opts: {"public-key": "TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc", "short-id": "0123456789abcdef"}
     network: "tcp"
-  - name: "vless-163.128.99.186-443"
-    type: "vless"
-    server: "163.128.99.186"
-    port: 443
-    uuid: "08e8f802-15b1-4874-8ed5-724a869a359e"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "www.apple.com"
-    reality-opts: {"public-key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00", "short-id": "52cec7b7cc6880ad"}
-    network: "tcp"
   - name: "hysteria2-8.209.253.145-16888"
     type: "hysteria2"
     server: "8.209.253.145"
@@ -10409,6 +10397,26 @@ proxies:
     udp: true
     sni: "8.209.253.145"
     skip-cert-verify: true
+  - name: "trojan-45.135.228.80-443"
+    type: "trojan"
+    server: "45.135.228.80"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    servername: "faithful-lemming.otter826.click"
+    skip-cert-verify: true
+    network: "tcp"
+  - name: "trojan-inviting-serval.otter826.click-443"
+    type: "trojan"
+    server: "inviting-serval.otter826.click"
+    port: 443
+    password: "UX82473651"
+    tls: true
+    udp: true
+    servername: "inviting-serval.otter826.click"
+    skip-cert-verify: true
+    network: "tcp"
   - name: "vless-66.90.116.78-443"
     type: "vless"
     server: "66.90.116.78"
@@ -10421,6 +10429,18 @@ proxies:
     servername: "www.apple.com"
     reality-opts: {"public-key": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I", "short-id": "e148f71a25c7f167"}
     network: "tcp"
+  - name: "vless-163.128.99.186-443"
+    type: "vless"
+    server: "163.128.99.186"
+    port: 443
+    uuid: "08e8f802-15b1-4874-8ed5-724a869a359e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "safari"
+    tls: true
+    servername: "www.apple.com"
+    reality-opts: {"public-key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00", "short-id": "52cec7b7cc6880ad"}
+    network: "tcp"
   - name: "ss-172.237.73.233-1081"
     type: "ss"
     server: "172.237.73.233"
@@ -10428,14 +10448,22 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "vuguVfag2Zt5GjVeOGAp4A"
     udp: true
-  - name: "trojan-inviting-serval.otter826.click-443"
+  - name: "ss-3.15.21.206-443"
+    type: "ss"
+    server: "3.15.21.206"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+  - name: "trojan-peaceful-lamprey.otter826.click-443"
     type: "trojan"
-    server: "inviting-serval.otter826.click"
+    server: "peaceful-lamprey.otter826.click"
     port: 443
     password: "UX82473651"
     tls: true
     udp: true
-    servername: "inviting-serval.otter826.click"
+    servername: "peaceful-lamprey.otter826.click"
+    skip-cert-verify: true
     network: "tcp"
   - name: "trojan-glad-mallard.otter826.click-443"
     type: "trojan"
@@ -10506,16 +10534,6 @@ proxies:
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     udp: true
-  - name: "trojan-45.135.228.80-443"
-    type: "trojan"
-    server: "45.135.228.80"
-    port: 443
-    password: "UX82473651"
-    tls: true
-    udp: true
-    servername: "faithful-lemming.otter826.click"
-    skip-cert-verify: true
-    network: "tcp"
   - name: "trojan-87.121.33.34-443"
     type: "trojan"
     server: "87.121.33.34"
@@ -10603,12 +10621,12 @@ proxies:
     servername: "www.apple.com"
     reality-opts: {"public-key": "zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8", "short-id": "ae003b493b7cb759"}
     network: "tcp"
-  - name: "ss-13.231.222.151-443"
+  - name: "ss-15.237.142.154-443"
     type: "ss"
-    server: "13.231.222.151"
+    server: "15.237.142.154"
     port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
     udp: true
   - name: "trojan-87.121.33.113-443"
     type: "trojan"
@@ -10632,17 +10650,6 @@ proxies:
     servername: "www.microsoft.com"
     reality-opts: {"public-key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8", "short-id": "684c7531e599dec0"}
     network: "raw"
-  - name: "vless-46.250.250.149-2053"
-    type: "vless"
-    server: "46.250.250.149"
-    port: 2053
-    uuid: "e7109e79-7211-445a-a8e5-8a2c914bee9c"
-    udp: true
-    client-fingerprint: "ios"
-    tls: true
-    servername: "www.cloudflare.com"
-    reality-opts: {"public-key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE", "short-id": "1ae3e2a180b2e0f8"}
-    network: "tcp"
   - name: "vless-172.105.197.24-443"
     type: "vless"
     server: "172.105.197.24"
@@ -10655,6 +10662,17 @@ proxies:
     reality-opts: {"public-key": "EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms", "short-id": "772bef67"}
     network: "ws"
     ws-opts: {"path": "/ws", "headers": {"Host": "itunes.apple.com"}}
+  - name: "vless-46.250.250.149-2053"
+    type: "vless"
+    server: "46.250.250.149"
+    port: 2053
+    uuid: "e7109e79-7211-445a-a8e5-8a2c914bee9c"
+    udp: true
+    client-fingerprint: "edge"
+    tls: true
+    servername: "www.cloudflare.com"
+    reality-opts: {"public-key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE", "short-id": "1ae3e2a180b2e0f8"}
+    network: "tcp"
   - name: "vless-149.88.106.72-52014"
     type: "vless"
     server: "149.88.106.72"
@@ -10666,6 +10684,17 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
+    network: "tcp"
+  - name: "vless-82.41.50.104-20057"
+    type: "vless"
+    server: "82.41.50.104"
+    port: 20057
+    uuid: "c597ad5d-e376-4681-9d5e-8210cdd0f59e"
+    udp: true
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "aws.amazon.com"
+    reality-opts: {"public-key": "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4", "short-id": "46e3b75cd192562a"}
     network: "tcp"
   - name: "vless-38.145.220.193-443"
     type: "vless"
@@ -10700,6 +10729,18 @@ proxies:
     udp: true
     network: "ws"
     ws-opts: {"path": "e0856508-d693-450a-a099-455091dc4f25-vm"}
+  - name: "vmess-www.wjzhx.com-443"
+    type: "vmess"
+    server: "www.wjzhx.com"
+    port: 443
+    uuid: "a44962fc-2ff3-43a8-b91c-ef9e24043c86"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "www.wjzhx.com"
+    network: "ws"
+    ws-opts: {"path": "/wss", "headers": {"Host": "d3w.ircloud.space"}}
   - name: "vmess-172.111.36.123-1270"
     type: "vmess"
     server: "172.111.36.123"
@@ -10726,12 +10767,12 @@ proxies:
     udp: true
     sni: "47.89.232.46%25252cus"
     skip-cert-verify: true
-  - name: "ss-47.91.18.202-5555"
+  - name: "ss-jpa.123069.xyz-53758"
     type: "ss"
-    server: "47.91.18.202"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
+    server: "jpa.123069.xyz"
+    port: 53758
+    cipher: "aes-128-gcm"
+    password: "Bwlqh7GcFB"
     udp: true
   - name: "ss-47.250.112.63-443"
     type: "ss"
@@ -10739,20 +10780,6 @@ proxies:
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
-    udp: true
-  - name: "ss-128.199.172.224-8080"
-    type: "ss"
-    server: "128.199.172.224"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "ss-jpa.123069.xyz-53758"
-    type: "ss"
-    server: "jpa.123069.xyz"
-    port: 53758
-    cipher: "aes-128-gcm"
-    password: "Bwlqh7GcFB"
     udp: true
   - name: "ss-95.215.201.18-19999"
     type: "ss"
@@ -10768,16 +10795,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "oZIoA69Q8yhcQV8ka3Pa3A"
     udp: true
-  - name: "trojan-peaceful-lamprey.otter826.click-443"
-    type: "trojan"
-    server: "peaceful-lamprey.otter826.click"
-    port: 443
-    password: "UX82473651"
-    tls: true
-    udp: true
-    servername: "peaceful-lamprey.otter826.click"
-    skip-cert-verify: true
-    network: "tcp"
   - name: "trojan-157.254.38.210-20003"
     type: "trojan"
     server: "157.254.38.210"
@@ -10911,6 +10928,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "ss-8.216.8.0-5555"
+    type: "ss"
+    server: "8.216.8.0"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
   - name: "ss-3.38.108.70-443"
     type: "ss"
     server: "3.38.108.70"
@@ -10979,18 +11003,6 @@ proxies:
     reality-opts: {"public-key": "4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw", "short-id": "0c0c806b"}
     network: "ws"
     ws-opts: {"path": "/ws", "headers": {"Host": "itunes.apple.com"}}
-  - name: "vless-139.162.91.247-443"
-    type: "vless"
-    server: "139.162.91.247"
-    port: 443
-    uuid: "8cfdacf8-e781-42f0-9872-8d1d22469de5"
-    udp: true
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "itunes.apple.com"
-    reality-opts: {"public-key": "_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8", "short-id": "536d7739"}
-    network: "ws"
-    ws-opts: {"path": "/ws", "headers": {"Host": "itunes.apple.com"}}
   - name: "vless-82.117.225.12-443"
     type: "vless"
     server: "82.117.225.12"
@@ -10999,6 +11011,17 @@ proxies:
     udp: true
     tls: true
     servername: "kuruish.org"
+    network: "tcp"
+  - name: "vless-us02.dedione.mirrorspeed.com-443"
+    type: "vless"
+    server: "us02.dedione.mirrorspeed.com"
+    port: 443
+    uuid: "a0cbcae7-53b0-5972-a140-c896694207c2"
+    udp: true
+    client-fingerprint: "firefox"
+    tls: true
+    servername: "www.microsoft.com"
+    reality-opts: {"public-key": "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw", "short-id": "85338d3f6157600a"}
     network: "tcp"
   - name: "vless-172.236.241.130-443"
     type: "vless"
@@ -11023,17 +11046,6 @@ proxies:
     tls: true
     servername: "v1-dy.ixigua.com"
     reality-opts: {"public-key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4", "short-id": "c0056ef5"}
-    network: "tcp"
-  - name: "vless-us02.dedione.mirrorspeed.com-443"
-    type: "vless"
-    server: "us02.dedione.mirrorspeed.com"
-    port: 443
-    uuid: "a0cbcae7-53b0-5972-a140-c896694207c2"
-    udp: true
-    client-fingerprint: "firefox"
-    tls: true
-    servername: "www.microsoft.com"
-    reality-opts: {"public-key": "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw", "short-id": "85338d3f6157600a"}
     network: "tcp"
   - name: "vless-74.208.55.79-2053"
     type: "vless"
@@ -11113,17 +11125,6 @@ proxies:
     tls: true
     servername: "38.107.226.5"
     network: "tcp"
-  - name: "vmess-38.91.100.69-1270"
-    type: "vmess"
-    server: "38.91.100.69"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "38.91.100.69"
-    network: "tcp"
   - name: "hysteria2-160.187.100.109-443"
     type: "hysteria2"
     server: "160.187.100.109"
@@ -11132,19 +11133,19 @@ proxies:
     udp: true
     sni: "127.0.0.1"
     skip-cert-verify: true
+  - name: "hysteria2-zaobasg.890718.xyz-16435"
+    type: "hysteria2"
+    server: "zaobasg.890718.xyz"
+    port: 16435
+    password: "dca14e9f-0501-4b65-b740-b801c09fd80c"
+    udp: true
+    sni: "zaobasg.890718.xyz"
   - name: "ss-149.88.106.73-19999"
     type: "ss"
     server: "149.88.106.73"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "ss-47.251.252.188-443"
-    type: "ss"
-    server: "47.251.252.188"
-    port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
     udp: true
   - name: "ss-67.220.73.247-443"
     type: "ss"
@@ -11217,6 +11218,18 @@ proxies:
     servername: "hk.catxstar.com"
     skip-cert-verify: true
     network: "tcp"
+  - name: "vless-139.162.91.247-443"
+    type: "vless"
+    server: "139.162.91.247"
+    port: 443
+    uuid: "8cfdacf8-e781-42f0-9872-8d1d22469de5"
+    udp: true
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "itunes.apple.com"
+    reality-opts: {"public-key": "_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8", "short-id": "536d7739"}
+    network: "ws"
+    ws-opts: {"path": "/ws", "headers": {"Host": "itunes.apple.com"}}
   - name: "vless-aisplay.ais.co.th-80 #2"
     type: "vless"
     server: "aisplay.ais.co.th"
@@ -11260,6 +11273,16 @@ proxies:
     reality-opts: {"public-key": "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA", "short-id": "ac184496"}
     network: "ws"
     ws-opts: {"path": "/ws"}
+  - name: "vless-185.220.68.226-20205 #3"
+    type: "vless"
+    server: "185.220.68.226"
+    port: 20205
+    uuid: "d1c25a21-50f0-47ef-9a45-3ce85610deb1"
+    udp: true
+    tls: true
+    servername: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
+    network: "ws"
+    ws-opts: {"path": "/@Marisa_kristifp=ios", "headers": {"Host": "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"}}
   - name: "vless-104.17.145.145-443"
     type: "vless"
     server: "104.17.145.145"
@@ -11316,18 +11339,6 @@ proxies:
     servername: "smart2.khinikadze.com"
     reality-opts: {"public-key": "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8"}
     network: "tcp"
-  - name: "vless-bd09cbr.nl10.hopnode.icu-25360"
-    type: "vless"
-    server: "bd09cbr.nl10.hopnode.icu"
-    port: 25360
-    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
-    tls: true
-    servername: "bd09cbr.nl10.hopnode.icu"
-    reality-opts: {"public-key": "pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k", "short-id": "4a32765e4de4cfc9"}
-    network: "tcp"
   - name: "vless-109.66.98.234-443"
     type: "vless"
     server: "109.66.98.234"
@@ -11340,16 +11351,6 @@ proxies:
     servername: "0bc585t.nl14.hopnode.icu"
     reality-opts: {"public-key": "KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc", "short-id": "880a58547b9d2908"}
     network: "tcp"
-  - name: "vmess-168.138.43.75-80"
-    type: "vmess"
-    server: "168.138.43.75"
-    port: 80
-    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "ws"
-    ws-opts: {"path": "/cctv13.m3u8", "headers": {"Host": "168.138.43.75"}}
   - name: "vmess-162.251.60.97-1270"
     type: "vmess"
     server: "162.251.60.97"
@@ -11405,26 +11406,6 @@ proxies:
     tls: true
     servername: ""
     network: "tcp"
-  - name: "vmess-riality-germany4-cc.gamelip.ir-110"
-    type: "vmess"
-    server: "riality-germany4-cc.gamelip.ir"
-    port: 110
-    uuid: "4ee7fb31-f719-42ef-86c2-f482b701e53d"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "tcp"
-  - name: "vmess-46.105.222.156-1270"
-    type: "vmess"
-    server: "46.105.222.156"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    network: "raw"
   - name: "hysteria2-gcmmyo11e.hk-node.552213.xyz-30000"
     type: "hysteria2"
     server: "gcmmyo11e.hk-node.552213.xyz"
@@ -11439,9 +11420,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "ss-8.216.8.0-5555"
+  - name: "ss-8.216.15.30-5555"
     type: "ss"
-    server: "8.216.8.0"
+    server: "8.216.15.30"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -11481,16 +11462,16 @@ proxies:
     cipher: "aes-128-gcm"
     password: "shadowsocks"
     udp: true
-  - name: "ss-3.15.21.206-443"
+  - name: "ss-8.216.14.14-5555"
     type: "ss"
-    server: "3.15.21.206"
-    port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
+    server: "8.216.14.14"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
-  - name: "ss-149.40.57.138-19999"
+  - name: "ss-67.220.73.178-19999"
     type: "ss"
-    server: "149.40.57.138"
+    server: "67.220.73.178"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -11509,6 +11490,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "cdBIDV42DCwnfIN"
     udp: true
+  - name: "ss-82.38.31.193-8080"
+    type: "ss"
+    server: "82.38.31.193"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
   - name: "ss-leviko-nl2443.shopingggg.ir-8080"
     type: "ss"
     server: "leviko-nl2443.shopingggg.ir"
@@ -11516,12 +11504,12 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     udp: true
-  - name: "ss-172.99.189.142-19999"
+  - name: "ss-54.194.198.81-443"
     type: "ss"
-    server: "172.99.189.142"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "54.194.198.81"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
     udp: true
   - name: "vless-139.162.91.209-443"
     type: "vless"
@@ -11566,14 +11554,6 @@ proxies:
     servername: "www.apple.com"
     reality-opts: {"public-key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI", "short-id": "83877c9bc8b1934e"}
     network: "tcp"
-  - name: "vless-172.67.75.172-8080"
-    type: "vless"
-    server: "172.67.75.172"
-    port: 8080
-    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
-    udp: true
-    network: "ws"
-    ws-opts: {"path": "/", "headers": {"Host": "free.nadun.store"}}
   - name: "vless-172.235.50.209-443"
     type: "vless"
     server: "172.235.50.209"
@@ -11597,28 +11577,6 @@ proxies:
     servername: "www.cloudflare.com"
     reality-opts: {"public-key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA", "short-id": "a51c3ccb2320024a"}
     network: "tcp"
-  - name: "vless-103.106.229.177-21002"
-    type: "vless"
-    server: "103.106.229.177"
-    port: 21002
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    udp: true
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "www.cloudflare.com"
-    reality-opts: {"public-key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA", "short-id": "d9a6b52e98121db2"}
-    network: "tcp"
-  - name: "vless-103.106.229.177-21004"
-    type: "vless"
-    server: "103.106.229.177"
-    port: 21004
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    udp: true
-    client-fingerprint: "random"
-    tls: true
-    servername: "www.cloudflare.com"
-    reality-opts: {"public-key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA", "short-id": "4e0418d648f86141"}
-    network: "tcp"
   - name: "vless-38.83.114.83-52014"
     type: "vless"
     server: "38.83.114.83"
@@ -11631,6 +11589,16 @@ proxies:
     servername: "cloudflare.com"
     reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
     network: "tcp"
+  - name: "vless-154.197.64.252-443 #5"
+    type: "vless"
+    server: "154.197.64.252"
+    port: 443
+    uuid: "0d46fdf1-0dc5-4a71-8dfc-8f68ff6aab66"
+    udp: true
+    tls: true
+    servername: "worker3.reviso4655.workers.dev"
+    network: "ws"
+    ws-opts: {"path": "/", "headers": {"Host": "worker3.reviso4655.workers.dev"}}
   - name: "vless-45.144.112.55-443"
     type: "vless"
     server: "45.144.112.55"
@@ -11642,18 +11610,6 @@ proxies:
     tls: true
     servername: "yahoo.com"
     reality-opts: {"public-key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg", "short-id": "c39cc7310a"}
-    network: "tcp"
-  - name: "vless-38.91.101.196-52014"
-    type: "vless"
-    server: "38.91.101.196"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "edge"
-    tls: true
-    servername: "cloudflare.com"
-    reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
     network: "tcp"
   - name: "vless-38.91.101.135-52014"
     type: "vless"
@@ -11677,36 +11633,40 @@ proxies:
     servername: "youtube-user1980ai.894565.xyz"
     network: "ws"
     ws-opts: {"path": "/youtube-user1980ai", "headers": {"Host": "youtube-user1980ai.894565.xyz"}}
-  - name: "vless-lesson7.schoolpizorbz.xyz-443"
+  - name: "vless-151.241.173.79-443"
     type: "vless"
-    server: "lesson7.schoolpizorbz.xyz"
+    server: "151.241.173.79"
     port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    uuid: "9be4a83d-3717-418d-a845-e49147cf7d63"
     udp: true
     flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     tls: true
-    reality-opts: {"public-key": "GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE", "short-id": "2e3656d5425ca623"}
-    network: "tcp"
-  - name: "vless-91.107.246.183-443"
-    type: "vless"
-    server: "91.107.246.183"
-    port: 443
-    uuid: "05c1e0ae-20b2-497e-b3fb-4ec61d80c005"
-    udp: true
-    network: "ws"
-    ws-opts: {"path": "/"}
-  - name: "vless-eurocast.work-26060"
-    type: "vless"
-    server: "eurocast.work"
-    port: 26060
-    uuid: "4677902c-a62c-4060-bf26-cbf03b125971"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "firefox"
-    tls: true
-    servername: "eurocast.work"
+    servername: "www.apple.com"
+    reality-opts: {"public-key": "2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw", "short-id": "c0129ed0f372d951"}
     network: "raw"
+  - name: "vless-bd09cbr.nl10.hopnode.icu-25360"
+    type: "vless"
+    server: "bd09cbr.nl10.hopnode.icu"
+    port: 25360
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    reality-opts: {"public-key": "pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k", "short-id": "4a32765e4de4cfc9"}
+    network: "raw"
+  - name: "vless-smart2.khinikadze.com-443"
+    type: "vless"
+    server: "smart2.khinikadze.com"
+    port: 443
+    uuid: "3a308c69-233d-4f01-95cb-e9a3e394ee5f"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "qq"
+    tls: true
+    servername: "smart2.khinikadze.com"
+    reality-opts: {"public-key": "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8"}
+    network: "tcp"
   - name: "vless-196.198.111.206-8443"
     type: "vless"
     server: "196.198.111.206"
@@ -11738,7 +11698,7 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
+    servername: ""
     network: "tcp"
   - name: "vmess-162.251.62.31-1270"
     type: "vmess"
@@ -11773,6 +11733,59 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     network: "tcp"
+  - name: "vmess-167.88.63.39-1270"
+    type: "vmess"
+    server: "167.88.63.39"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "vmess-riality-germany4-cc.gamelip.ir-110"
+    type: "vmess"
+    server: "riality-germany4-cc.gamelip.ir"
+    port: 110
+    uuid: "4ee7fb31-f719-42ef-86c2-f482b701e53d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: "tcp"
+  - name: "vmess-162.251.62.44-1270"
+    type: "vmess"
+    server: "162.251.62.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "162.251.62.44"
+    network: "tcp"
+  - name: "vmess-209.38.42.238-1270"
+    type: "vmess"
+    server: "209.38.42.238"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "none"
+    network: "tcp"
+  - name: "vmess-46.105.222.156-1270"
+    type: "vmess"
+    server: "46.105.222.156"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
   - name: "hysteria2-152-69-231-175.liao.kdns.fr-50160"
     type: "hysteria2"
     server: "152-69-231-175.liao.kdns.fr"
@@ -11781,11 +11794,11 @@ proxies:
     udp: true
     sni: "127.0.0.1"
     skip-cert-verify: true
-  - name: "hysteria2-198.247.124.187-23456"
+  - name: "hysteria2-152.69.231.175-50160"
     type: "hysteria2"
-    server: "198.247.124.187"
-    port: 23456
-    password: "dongtaiwang.com"
+    server: "152.69.231.175"
+    port: 50160
+    password: "1beb216e3f60aea9555dae60d219a5ca"
     udp: true
     skip-cert-verify: true
   - name: "ss-8.211.174.60-5555"
@@ -11816,12 +11829,12 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "ss-8.209.221.90-5555"
+  - name: "ss-128.199.172.224-8080"
     type: "ss"
-    server: "8.209.221.90"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
+    server: "128.199.172.224"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
     udp: true
   - name: "ss-107.151.182.253-8080"
     type: "ss"
@@ -11830,12 +11843,12 @@ proxies:
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
     udp: true
-  - name: "ss-185.215.132.9-19999"
+  - name: "ss-168.138.205.100-53758"
     type: "ss"
-    server: "185.215.132.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "168.138.205.100"
+    port: 53758
+    cipher: "aes-128-gcm"
+    password: "Bwlqh7GcFB"
     udp: true
   - name: "ss-18.225.77.180-443"
     type: "ss"
@@ -11844,6 +11857,13 @@ proxies:
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
+  - name: "ss-38.121.43.225-19999"
+    type: "ss"
+    server: "38.121.43.225"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "ss-leviko-us1775.shopingggg.ir-19999"
     type: "ss"
     server: "leviko-us1775.shopingggg.ir"
@@ -11851,12 +11871,12 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "ss-38.121.43.225-19999"
+  - name: "ss-51.44.25.47-443"
     type: "ss"
-    server: "38.121.43.225"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "51.44.25.47"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
     udp: true
   - name: "ss-54.154.184.35-443"
     type: "ss"
@@ -11889,20 +11909,6 @@ proxies:
   - name: "ss-51.44.166.110-443"
     type: "ss"
     server: "51.44.166.110"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "ss-54.217.18.186-443"
-    type: "ss"
-    server: "54.217.18.186"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
-  - name: "ss-15.237.142.154-443"
-    type: "ss"
-    server: "15.237.142.154"
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
@@ -11948,7 +11954,7 @@ proxies:
     uuid: "ea4aec36-df85-4369-b8f1-1d8da83ab1c7"
     udp: true
     flow: "xtls-rprx-vision"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     tls: true
     servername: "www.apple.com"
     reality-opts: {"public-key": "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs", "short-id": "147ee475565ba91c"}
@@ -11975,6 +11981,17 @@ proxies:
     servername: "jp3.yohototo.top"
     network: "ws"
     ws-opts: {"path": "tyxyws", "headers": {"Host": "jp3.yohototo.top"}}
+  - name: "vless-103.106.229.177-21004"
+    type: "vless"
+    server: "103.106.229.177"
+    port: 21004
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    client-fingerprint: "firefox"
+    tls: true
+    servername: "www.cloudflare.com"
+    reality-opts: {"public-key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA", "short-id": "4e0418d648f86141"}
+    network: "tcp"
   - name: "vless-103.106.229.177-21003"
     type: "vless"
     server: "103.106.229.177"
@@ -11986,15 +12003,6 @@ proxies:
     servername: "www.cloudflare.com"
     reality-opts: {"public-key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA", "short-id": "f3602a3a1cf928b7"}
     network: "tcp"
-  - name: "vless-222.167.237.177-443"
-    type: "vless"
-    server: "222.167.237.177"
-    port: 443
-    uuid: "f4a16e97-d212-4693-aca6-156e7ae21d28"
-    udp: true
-    tls: true
-    servername: "myrtle-sound.cdn.cachefleet.com"
-    network: "grpc"
   - name: "vless-38.128.66.32-52014"
     type: "vless"
     server: "38.128.66.32"
@@ -12007,6 +12015,26 @@ proxies:
     servername: "cloudflare.com"
     reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
     network: "tcp"
+  - name: "vless-103.106.229.177-21002"
+    type: "vless"
+    server: "103.106.229.177"
+    port: 21002
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    client-fingerprint: "random"
+    tls: true
+    servername: "www.cloudflare.com"
+    reality-opts: {"public-key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA", "short-id": "d9a6b52e98121db2"}
+    network: "tcp"
+  - name: "vless-222.167.237.177-443"
+    type: "vless"
+    server: "222.167.237.177"
+    port: 443
+    uuid: "f4a16e97-d212-4693-aca6-156e7ae21d28"
+    udp: true
+    tls: true
+    servername: "myrtle-sound.cdn.cachefleet.com"
+    network: "grpc"
   - name: "vless-38.121.43.102-52014"
     type: "vless"
     server: "38.121.43.102"
@@ -12074,6 +12102,17 @@ proxies:
     servername: "api.lindenfluss.top"
     reality-opts: {"public-key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs", "short-id": "a8"}
     network: "tcp"
+  - name: "vless-eurocast.work-26060"
+    type: "vless"
+    server: "eurocast.work"
+    port: 26060
+    uuid: "4677902c-a62c-4060-bf26-cbf03b125971"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
+    tls: true
+    servername: "eurocast.work"
+    network: "tcp"
   - name: "vless-9.247.23.209-443"
     type: "vless"
     server: "9.247.23.209"
@@ -12098,16 +12137,16 @@ proxies:
     servername: "gm4.omgcloud.ru"
     reality-opts: {"public-key": "esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs"}
     network: "tcp"
-  - name: "vless-163.245.42.56-443"
+  - name: "vless-lesson7.schoolpizorbz.xyz-443"
     type: "vless"
-    server: "163.245.42.56"
+    server: "lesson7.schoolpizorbz.xyz"
     port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
     udp: true
     flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
     tls: true
-    servername: "mother-earth.fyi"
-    reality-opts: {"public-key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"}
+    reality-opts: {"public-key": "GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE", "short-id": "2e3656d5425ca623"}
     network: "tcp"
   - name: "vless-pl3.omgcloud.ru-443"
     type: "vless"
@@ -12173,18 +12212,16 @@ proxies:
     tls: true
     servername: "rn.q1t.fun"
     network: "tcp"
-  - name: "vless-119.12.172.195-443"
-    type: "vless"
-    server: "119.12.172.195"
-    port: 443
-    uuid: "1235431b-b6b8-4add-bff4-a6d71bcc4d71"
+  - name: "vmess-168.138.43.75-80"
+    type: "vmess"
+    server: "168.138.43.75"
+    port: 80
+    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "firefox"
-    tls: true
-    servername: "dl.google.com"
-    reality-opts: {"public-key": "qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg", "short-id": "c11a9913"}
-    network: "tcp"
+    network: "ws"
+    ws-opts: {"path": "/cctv13.m3u8", "headers": {"Host": "jp01.a0a.xyz"}}
   - name: "vmess-38.64.138.135-1270"
     type: "vmess"
     server: "38.64.138.135"
@@ -12196,31 +12233,20 @@ proxies:
     tls: true
     servername: ""
     network: "tcp"
-  - name: "vmess-167.88.63.47-1270"
+  - name: "vmess-38.22.17.64-1270"
     type: "vmess"
-    server: "167.88.63.47"
+    server: "38.22.17.64"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
+    servername: ""
     network: "tcp"
   - name: "vmess-167.88.63.37-1270"
     type: "vmess"
     server: "167.88.63.37"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    network: "tcp"
-  - name: "vmess-167.88.63.39-1270"
-    type: "vmess"
-    server: "167.88.63.39"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -12240,9 +12266,9 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     network: "tcp"
-  - name: "vmess-162.251.62.44-1270"
+  - name: "vmess-167.88.63.47-1270"
     type: "vmess"
-    server: "162.251.62.44"
+    server: "167.88.63.47"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -12271,8 +12297,8 @@ proxies:
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-    network: "raw"
+    servername: "142.202.48.87"
+    network: "tcp"
   - name: "vmess-38.91.106.182-1270"
     type: "vmess"
     server: "38.91.106.182"
@@ -12294,6 +12320,17 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "vmess-38.91.100.69-1270"
+    type: "vmess"
+    server: "38.91.100.69"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "38.91.100.69"
     network: "tcp"
   - name: "vmess-172.111.38.246-1270"
     type: "vmess"
@@ -12318,24 +12355,6 @@ proxies:
     servername: "guanwang.awsno.com"
     network: "ws"
     ws-opts: {"path": "/hls/cctv5phd.m3u8", "headers": {"Host": "guanwang.awsno.com"}}
-  - name: "vmess-46.105.222.155-1270"
-    type: "vmess"
-    server: "46.105.222.155"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    network: "tcp"
-  - name: "hysteria2-152.69.231.175-50160"
-    type: "hysteria2"
-    server: "152.69.231.175"
-    port: 50160
-    password: "1beb216e3f60aea9555dae60d219a5ca"
-    udp: true
-    skip-cert-verify: true
   - name: "hysteria2-189.74.114.169-54183"
     type: "hysteria2"
     server: "189.74.114.169"
@@ -12385,16 +12404,16 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "ss-8.211.174.191-5555"
+  - name: "ss-8.216.17.86-6666"
     type: "ss"
-    server: "8.211.174.191"
-    port: 5555
+    server: "8.216.17.86"
+    port: 6666
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "ss-8.216.14.14-5555"
+  - name: "ss-8.211.174.191-5555"
     type: "ss"
-    server: "8.216.14.14"
+    server: "8.211.174.191"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -12426,13 +12445,6 @@ proxies:
     port: 8080
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "ss-8.216.5.230-5555"
-    type: "ss"
-    server: "8.216.5.230"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
     udp: true
   - name: "ss-129.150.59.74-14384"
     type: "ss"
@@ -12511,6 +12523,21 @@ proxies:
     cipher: "2022-blake3-chacha20-poly1305"
     password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
     udp: true
+  - name: "ss-54.217.18.186-443"
+    type: "ss"
+    server: "54.217.18.186"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    udp: true
+  - name: "vless-172.67.209.117-2095"
+    type: "vless"
+    server: "172.67.209.117"
+    port: 2095
+    uuid: "7c951907-d4a8-49f3-86c8-0a6fc00e3f81"
+    udp: true
+    network: "ws"
+    ws-opts: {"path": "/"}
   - name: "vless-84.235.244.108-22573"
     type: "vless"
     server: "84.235.244.108"
@@ -12519,29 +12546,6 @@ proxies:
     udp: true
     network: "ws"
     ws-opts: {"path": "/", "headers": {"Host": "uae.unixzone.us"}}
-  - name: "vless-154.40.137.87-443"
-    type: "vless"
-    server: "154.40.137.87"
-    port: 443
-    uuid: "48b0e993-c3a4-4f7e-a771-36c64095fb0e"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "www.apple.com"
-    reality-opts: {"public-key": "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng", "short-id": "93923204863bd5bd"}
-    network: "tcp"
-  - name: "vless-66.70.179.198-2053"
-    type: "vless"
-    server: "66.70.179.198"
-    port: 2053
-    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
-    udp: true
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "www.google.com"
-    reality-opts: {"public-key": "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU", "short-id": "d9706edfd06bbdd1"}
-    network: "tcp"
   - name: "vless-38.91.106.247-52014"
     type: "vless"
     server: "38.91.106.247"
@@ -12554,6 +12558,27 @@ proxies:
     servername: "cloudflare.com"
     reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
     network: "tcp"
+  - name: "vless-oxkcirrh.easyiran.org-8443"
+    type: "vless"
+    server: "oxkcirrh.easyiran.org"
+    port: 8443
+    uuid: "950dcefa-f3b9-4046-aabc-1b9cd0144db8"
+    udp: true
+    tls: true
+    servername: "oxkcirrh.easyiran.org"
+    network: "ws"
+    ws-opts: {"path": "/"}
+  - name: "vless-assets.sosun4ik.top-443"
+    type: "vless"
+    server: "assets.sosun4ik.top"
+    port: 443
+    uuid: "107f9488-11b1-4b69-b57a-f8c6fbc9a7b2"
+    udp: true
+    client-fingerprint: "firefox"
+    tls: true
+    servername: "assets.sosun4ik.top"
+    reality-opts: {"public-key": "mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY", "short-id": "c8df58dd5062193b"}
+    network: "grpc"
   - name: "vless-gm4.omgcloud.ru-443"
     type: "vless"
     server: "gm4.omgcloud.ru"
@@ -12588,30 +12613,6 @@ proxies:
     tls: true
     servername: "194.87.227.156"
     network: "tcp"
-  - name: "vless-151.241.173.79-443"
-    type: "vless"
-    server: "151.241.173.79"
-    port: 443
-    uuid: "9be4a83d-3717-418d-a845-e49147cf7d63"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "www.apple.com"
-    reality-opts: {"public-key": "2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw", "short-id": "c0129ed0f372d951"}
-    network: "raw"
-  - name: "vless-45.198.0.190-8446"
-    type: "vless"
-    server: "45.198.0.190"
-    port: 8446
-    uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "randomized"
-    tls: true
-    servername: "www.nvidia.com"
-    reality-opts: {"public-key": "w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8", "short-id": "a1b2c3d4e5f646"}
-    network: "tcp"
   - name: "vless-48.102.143.203-8443"
     type: "vless"
     server: "48.102.143.203"
@@ -12623,6 +12624,18 @@ proxies:
     tls: true
     servername: "www.oxaeprivett.online"
     reality-opts: {"public-key": "1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk", "short-id": "a1b2c3d4e5f601"}
+    network: "tcp"
+  - name: "vless-45.198.0.190-8446"
+    type: "vless"
+    server: "45.198.0.190"
+    port: 8446
+    uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "randomized"
+    tls: true
+    servername: "www.nvidia.com"
+    reality-opts: {"public-key": "w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8", "short-id": "a1b2c3d4e5f646"}
     network: "tcp"
   - name: "vless-77.83.247.149-443"
     type: "vless"
@@ -12668,18 +12681,6 @@ proxies:
     tls: true
     servername: "app.streamru19.net"
     network: "tcp"
-  - name: "vless-smart2.khinikadze.com-443"
-    type: "vless"
-    server: "smart2.khinikadze.com"
-    port: 443
-    uuid: "3a308c69-233d-4f01-95cb-e9a3e394ee5f"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "qq"
-    tls: true
-    servername: "smart2.khinikadze.com"
-    reality-opts: {"public-key": "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8"}
-    network: "raw"
   - name: "vless-84.75.64.155-443"
     type: "vless"
     server: "84.75.64.155"
@@ -12702,17 +12703,6 @@ proxies:
     servername: "4cbbbbt.nl28.hopnode.icu"
     reality-opts: {"public-key": "udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ", "short-id": "fa70d1e471ada5da"}
     network: "tcp"
-  - name: "vless-sos.v4.rnpteam.com-443"
-    type: "vless"
-    server: "sos.v4.rnpteam.com"
-    port: 443
-    uuid: "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d"
-    udp: true
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "force2-xn.xelfona.ir"
-    network: "ws"
-    ws-opts: {"path": "/", "headers": {"Host": "force2-xn.xelfona.ir"}}
   - name: "vless-72.56.8.47-443"
     type: "vless"
     server: "72.56.8.47"
@@ -12720,6 +12710,17 @@ proxies:
     uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
     udp: true
     client-fingerprint: "chrome"
+    tls: true
+    servername: "frame47.northcreek.top"
+    network: "ws"
+    ws-opts: {"path": "/api/frame/f47-nl", "headers": {"Host": "frame47.northcreek.top"}}
+  - name: "vless-frame47.northcreek.top-443"
+    type: "vless"
+    server: "frame47.northcreek.top"
+    port: 443
+    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
+    udp: true
+    client-fingerprint: "qq"
     tls: true
     servername: "frame47.northcreek.top"
     network: "ws"
@@ -12736,28 +12737,6 @@ proxies:
     servername: "da1c91t.es2.hopnode.icu"
     reality-opts: {"public-key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ", "short-id": "495b02e4ce9bacd3"}
     network: "tcp"
-  - name: "vless-168.113.137.79-443"
-    type: "vless"
-    server: "168.113.137.79"
-    port: 443
-    uuid: "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a"
-    udp: true
-    client-fingerprint: "safari"
-    tls: true
-    servername: "ridge79.nookandladle.xyz"
-    network: "ws"
-    ws-opts: {"path": "/api/ridge/r79-nl", "headers": {"Host": "ridge79.nookandladle.xyz"}}
-  - name: "vless-frame47.northcreek.top-443"
-    type: "vless"
-    server: "frame47.northcreek.top"
-    port: 443
-    uuid: "ffa07fbb-a027-40ce-a857-a73a1c2ead8b"
-    udp: true
-    client-fingerprint: "ios"
-    tls: true
-    servername: "frame47.northcreek.top"
-    network: "ws"
-    ws-opts: {"path": "/api/frame/f47-nl", "headers": {"Host": "frame47.northcreek.top"}}
   - name: "vless-ridge79.nookandladle.xyz-443"
     type: "vless"
     server: "ridge79.nookandladle.xyz"
@@ -12788,17 +12767,16 @@ proxies:
     udp: true
     network: "ws"
     ws-opts: {"path": "/QQqun-737805443"}
-  - name: "vmess-38.22.17.64-1270"
+  - name: "vmess-156.245.232.239-35043"
     type: "vmess"
-    server: "38.22.17.64"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    server: "156.245.232.239"
+    port: 35043
+    uuid: "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
     alterId: 0
     cipher: "auto"
     udp: true
-    tls: true
-    servername: "38.22.17.64"
-    network: "tcp"
+    network: "ws"
+    ws-opts: {"path": "/", "headers": {"Host": "156.245.232.239"}}
   - name: "vmess-172.111.36.147-1270"
     type: "vmess"
     server: "172.111.36.147"
@@ -12854,9 +12832,9 @@ proxies:
     tls: true
     servername: "ekb.eg"
     network: "tcp"
-  - name: "vmess-209.38.42.238-1270"
+  - name: "vmess-91.134.35.72-1270"
     type: "vmess"
-    server: "209.38.42.238"
+    server: "91.134.35.72"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -12864,7 +12842,7 @@ proxies:
     udp: true
     tls: true
     servername: "xmfhlpy.com"
-    network: "tcp"
+    network: "raw"
   - name: "vmess-79.137.99.183-1270"
     type: "vmess"
     server: "79.137.99.183"
@@ -12876,6 +12854,17 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     network: "raw"
+  - name: "vmess-46.105.222.155-1270"
+    type: "vmess"
+    server: "46.105.222.155"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
   - name: "hysteria2-31.57.248.176-50160"
     type: "hysteria2"
     server: "31.57.248.176"
@@ -12907,6 +12896,13 @@ proxies:
     password: "ZdckBHkteo9SFxcbcz7dVPw1"
     udp: true
     sni: "sync.lvregina.top"
+    skip-cert-verify: true
+  - name: "hysteria2-198.247.124.187-23456"
+    type: "hysteria2"
+    server: "198.247.124.187"
+    port: 23456
+    password: "dongtaiwang.com"
+    udp: true
     skip-cert-verify: true
   - name: "ss-47.245.54.15-5555"
     type: "ss"
@@ -12978,13 +12974,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "ss-8.216.18.170-5555"
-    type: "ss"
-    server: "8.216.18.170"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
   - name: "ss-47.74.18.249-5555"
     type: "ss"
     server: "47.74.18.249"
@@ -13027,12 +13016,26 @@ proxies:
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
     udp: true
-  - name: "ss-102.37.156.224-443"
+  - name: "ss-185.176.204.18-19999"
     type: "ss"
-    server: "102.37.156.224"
-    port: 443
+    server: "185.176.204.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "ss-82.38.31.39-8080"
+    type: "ss"
+    server: "82.38.31.39"
+    port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "aduB9HGxQHjA2SBMRjkHX6"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "ss-193.29.139.234-8080"
+    type: "ss"
+    server: "193.29.139.234"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "4a2rfixophdjffa8KVA4Aa"
     udp: true
   - name: "ss-51.44.164.78-443"
     type: "ss"
@@ -13040,13 +13043,6 @@ proxies:
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "ss-91.201.65.122-9050"
-    type: "ss"
-    server: "91.201.65.122"
-    port: 9050
-    cipher: "aes-256-cfb"
-    password: "FG5ddLsMPbV5CutE"
     udp: true
   - name: "vless-156.226.168.221-35193"
     type: "vless"
@@ -13091,17 +13087,16 @@ proxies:
     servername: "jp3.yohototo.top"
     network: "ws"
     ws-opts: {"path": "/tyxyws", "headers": {"Host": "jp3.yohototo.top"}}
-  - name: "vless-159.89.87.21-28190"
+  - name: "vless-66.70.179.198-2053"
     type: "vless"
-    server: "159.89.87.21"
-    port: 28190
-    uuid: "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e"
+    server: "66.70.179.198"
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
     udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     tls: true
-    servername: "aws.amazon.com"
-    reality-opts: {"public-key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"}
+    servername: "www.google.com"
+    reality-opts: {"public-key": "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU", "short-id": "d9706edfd06bbdd1"}
     network: "tcp"
   - name: "vless-82.26.79.192-20115"
     type: "vless"
@@ -13140,7 +13135,7 @@ proxies:
     uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
     udp: true
     flow: "xtls-rprx-vision"
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
     tls: true
     servername: "mother-earth.fyi"
     reality-opts: {"public-key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"}
@@ -13180,29 +13175,6 @@ proxies:
     servername: "pol.milas.top"
     reality-opts: {"public-key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY", "short-id": "4fa44664f6a566d3"}
     network: "tcp"
-  - name: "vless-217.60.132.11-443"
-    type: "vless"
-    server: "217.60.132.11"
-    port: 443
-    uuid: "95967c4e-f3ed-441c-b593-1b1e70f6154a"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "firefox"
-    tls: true
-    servername: "fra.milas.top"
-    reality-opts: {"public-key": "aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg", "short-id": "c787e06189a11366"}
-    network: "tcp"
-  - name: "vless-netherlands.avara.fit-443"
-    type: "vless"
-    server: "netherlands.avara.fit"
-    port: 443
-    uuid: "c6494b4e-e56a-4aaa-b29c-32773fefcc83"
-    udp: true
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "netherlands.avara.fit"
-    reality-opts: {"public-key": "jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ"}
-    network: "grpc"
   - name: "vless-177.3.209.36-443"
     type: "vless"
     server: "177.3.209.36"
@@ -13233,6 +13205,17 @@ proxies:
     servername: "site.check-looks.space"
     network: "ws"
     ws-opts: {"path": "/", "headers": {"Host": "site.check-looks.space"}}
+  - name: "vless-168.113.137.79-443"
+    type: "vless"
+    server: "168.113.137.79"
+    port: 443
+    uuid: "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a"
+    udp: true
+    client-fingerprint: "ios"
+    tls: true
+    servername: "ridge79.nookandladle.xyz"
+    network: "ws"
+    ws-opts: {"path": "/api/ridge/r79-nl", "headers": {"Host": "ridge79.nookandladle.xyz"}}
   - name: "vless-3642abt.pl4.hopnode.icu-443"
     type: "vless"
     server: "3642abt.pl4.hopnode.icu"
@@ -13244,17 +13227,6 @@ proxies:
     servername: "3642abt.pl4.hopnode.icu"
     reality-opts: {"public-key": "oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo", "short-id": "1fd40b10222db7e5"}
     network: "tcp"
-  - name: "vless-ridge79.harborlinepress.org-443"
-    type: "vless"
-    server: "ridge79.harborlinepress.org"
-    port: 443
-    uuid: "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a"
-    udp: true
-    client-fingerprint: "firefox"
-    tls: true
-    servername: "ridge79.harborlinepress.org"
-    network: "ws"
-    ws-opts: {"path": "/api/ridge/r79-nl", "headers": {"Host": "ridge79.harborlinepress.org"}}
   - name: "vless-55661dt.nl26.hopnode.icu-443"
     type: "vless"
     server: "55661dt.nl26.hopnode.icu"
@@ -13308,31 +13280,28 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     network: "tcp"
-  - name: "vmess-185.177.229.95-1270"
+  - name: "vmess-142.202.51.42-1270"
     type: "vmess"
-    server: "185.177.229.95"
+    server: "142.202.51.42"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-    network: "tcp"
-  - name: "vmess-172.99.189.239-1270"
-    type: "vmess"
-    server: "172.99.189.239"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
+    servername: "142.202.51.42"
     network: "tcp"
   - name: "hysteria2-vpn-hk-004.fastervpn.world-443"
     type: "hysteria2"
     server: "vpn-hk-004.fastervpn.world"
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    udp: true
+    sni: "vpn-hk-004.fastervpn.world"
+    skip-cert-verify: true
+  - name: "hysteria2-202.146.222.54-443"
+    type: "hysteria2"
+    server: "202.146.222.54"
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     udp: true
@@ -13368,9 +13337,30 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "ss-8.216.17.189-5555"
+    type: "ss"
+    server: "8.216.17.189"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "ss-8.211.130.59-5555"
+    type: "ss"
+    server: "8.211.130.59"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
   - name: "ss-8.216.18.189-5555"
     type: "ss"
     server: "8.216.18.189"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "ss-8.216.5.230-5555"
+    type: "ss"
+    server: "8.216.5.230"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -13406,20 +13396,6 @@ proxies:
   - name: "ss-8.211.128.146-5555"
     type: "ss"
     server: "8.211.128.146"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "ss-67.220.73.178-19999"
-    type: "ss"
-    server: "67.220.73.178"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "ss-47.245.32.129-5555"
-    type: "ss"
-    server: "47.245.32.129"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -13473,20 +13449,13 @@ proxies:
     cipher: "aes-128-gcm"
     password: "shadowsocks"
     udp: true
-  - name: "ss-82.38.31.39-8080"
-    type: "ss"
-    server: "82.38.31.39"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "vless-150.95.109.109-2086"
+    type: "vless"
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     udp: true
-  - name: "ss-54.194.198.81-443"
-    type: "ss"
-    server: "54.194.198.81"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
+    network: "tcp"
   - name: "vless-15.204.97.219-23576"
     type: "vless"
     server: "15.204.97.219"
@@ -13498,6 +13467,54 @@ proxies:
     tls: true
     servername: "fuck.rkn"
     reality-opts: {"public-key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"}
+    network: "tcp"
+  - name: "vless-154.40.137.87-443"
+    type: "vless"
+    server: "154.40.137.87"
+    port: 443
+    uuid: "48b0e993-c3a4-4f7e-a771-36c64095fb0e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "www.apple.com"
+    reality-opts: {"public-key": "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng", "short-id": "93923204863bd5bd"}
+    network: "tcp"
+  - name: "vless-159.89.87.21-28190"
+    type: "vless"
+    server: "159.89.87.21"
+    port: 28190
+    uuid: "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "aws.amazon.com"
+    reality-opts: {"public-key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"}
+    network: "tcp"
+  - name: "vless-38.91.101.196-52014"
+    type: "vless"
+    server: "38.91.101.196"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "ios"
+    tls: true
+    servername: "cloudflare.com"
+    reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
+    network: "tcp"
+  - name: "vless-smart2.khinikadze.com-443 #2"
+    type: "vless"
+    server: "smart2.khinikadze.com"
+    port: 443
+    uuid: "b341c4f6-d1e1-498c-a814-92d739c80bd2"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "qq"
+    tls: true
+    servername: "smart2.khinikadze.com"
+    reality-opts: {"public-key": "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8"}
     network: "tcp"
   - name: "vless-45.80.215.8-443"
     type: "vless"
@@ -13544,6 +13561,37 @@ proxies:
     servername: "bd09cbr.nl10.hopnode.icu"
     reality-opts: {"public-key": "pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k", "short-id": "4a32765e4de4cfc9"}
     network: "tcp"
+  - name: "vless-netherlands.avara.fit-443"
+    type: "vless"
+    server: "netherlands.avara.fit"
+    port: 443
+    uuid: "c6494b4e-e56a-4aaa-b29c-32773fefcc83"
+    udp: true
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "netherlands.avara.fit"
+    reality-opts: {"public-key": "jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ"}
+    network: "grpc"
+  - name: "vless-140.225.209.136-24443"
+    type: "vless"
+    server: "140.225.209.136"
+    port: 24443
+    uuid: "17d461d2-2f7f-475c-95f0-668bc4ac4a9e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
+    tls: true
+    servername: "cdn.onecloudstream.com"
+    reality-opts: {"public-key": "mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU", "short-id": "630ef6ed156efe69"}
+    network: "tcp"
+  - name: "vless-91.107.246.183-443"
+    type: "vless"
+    server: "91.107.246.183"
+    port: 443
+    uuid: "05c1e0ae-20b2-497e-b3fb-4ec61d80c005"
+    udp: true
+    network: "ws"
+    ws-opts: {"path": "/"}
   - name: "vless-pol.milas.top-443"
     type: "vless"
     server: "pol.milas.top"
@@ -13556,18 +13604,17 @@ proxies:
     servername: "pol.milas.top"
     reality-opts: {"public-key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY", "short-id": "4fa44664f6a566d3"}
     network: "tcp"
-  - name: "vless-138.199.55.246-52014"
+  - name: "vless-89.221.203.149-443"
     type: "vless"
-    server: "138.199.55.246"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "89.221.203.149"
+    port: 443
+    uuid: "c6494b4e-e56a-4aaa-b29c-32773fefcc83"
     udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
+    client-fingerprint: "firefox"
     tls: true
-    servername: "cloudflare.com"
-    reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
-    network: "tcp"
+    servername: "netherlands.avara.fit"
+    reality-opts: {"public-key": "jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ"}
+    network: "grpc"
   - name: "vless-161.97.160.224-443"
     type: "vless"
     server: "161.97.160.224"
@@ -13603,6 +13650,18 @@ proxies:
     tls: true
     servername: "ads.x5.ru"
     reality-opts: {"public-key": "Y_8zRhUBa3u3IpIkQWE0HrT62UMSzSz4D6C20VpVgVg", "short-id": "f8beab26"}
+    network: "tcp"
+  - name: "vless-177.3.252.240-8443"
+    type: "vless"
+    server: "177.3.252.240"
+    port: 8443
+    uuid: "5ea74f77-96e6-447e-9f7a-4d7e6d370d3e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "safari"
+    tls: true
+    servername: "hub.zadonat.net"
+    reality-opts: {"public-key": "SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI", "short-id": "a1ab5a56bccba12e"}
     network: "tcp"
   - name: "vless-h59o62bt0uo.country-39.de-nfast.com-443"
     type: "vless"
@@ -13671,18 +13730,6 @@ proxies:
     servername: "yahoo.com"
     reality-opts: {"public-key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg", "short-id": "c39cc7310a"}
     network: "tcp"
-  - name: "vless-185.229.9.209-443"
-    type: "vless"
-    server: "185.229.9.209"
-    port: 443
-    uuid: "b523d3cf-e126-4471-9f83-db99a8570436"
-    udp: true
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "firefox"
-    tls: true
-    servername: "yandex.ru"
-    reality-opts: {"public-key": "r6LKP3g2W5ruKICTDfH8rwM1PbMjdcgHU7cG6jppxTs", "short-id": "27e53bbcab7593d7"}
-    network: "raw"
   - name: "vless-104.17.145.43-2083"
     type: "vless"
     server: "104.17.145.43"
@@ -13705,20 +13752,31 @@ proxies:
     servername: "notes128.gazette.help"
     network: "ws"
     ws-opts: {"path": "/api/notes/v128-fi", "headers": {"Host": "notes128.gazette.help"}}
-  - name: "vless-journal14.pocketfern.top-443"
-    type: "vless"
-    server: "journal14.pocketfern.top"
-    port: 443
-    uuid: "7f7246a7-10f6-443e-8d2b-91a84403d257"
-    udp: true
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "journal14.pocketfern.top"
-    network: "ws"
-    ws-opts: {"path": "/api/editions/j14-de"}
-  - name: "vmess-162.19.82.57-1270"
+  - name: "vmess-185.177.229.95-1270"
     type: "vmess"
-    server: "162.19.82.57"
+    server: "185.177.229.95"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: ""
+    network: "tcp"
+  - name: "vmess-46.105.222.157-1270"
+    type: "vmess"
+    server: "46.105.222.157"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
+  - name: "vmess-172.99.189.239-1270"
+    type: "vmess"
+    server: "172.99.189.239"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -13738,17 +13796,17 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     network: "tcp"
-  - name: "vmess-46.105.222.157-1270"
+  - name: "vmess-154.47.19.225-1270"
     type: "vmess"
-    server: "46.105.222.157"
+    server: "154.47.19.225"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
-    servername: "xmfhlpy.com"
-    network: "tcp"
+    servername: "154.47.19.225"
+    network: "raw"
   - name: "vmess-saas.sin.fan-80"
     type: "vmess"
     server: "saas.sin.fan"
@@ -13759,6 +13817,70 @@ proxies:
     udp: true
     network: "ws"
     ws-opts: {"path": "08d8a02f-115b-484b-8055-14983e4add13-vm", "headers": {"Host": "cf5.634193.xyz"}}
+  - name: "hysteria2-50.7.38.243-443"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    udp: true
+    sni: "promo.betust.net"
+    skip-cert-verify: true
+  - name: "ss-8.216.3.160-5555"
+    type: "ss"
+    server: "8.216.3.160"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "ss-8.209.236.2-5555"
+    type: "ss"
+    server: "8.209.236.2"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "ss-15.204.247.244-443"
+    type: "ss"
+    server: "15.204.247.244"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "pKEW8JPByTVTLtM"
+    udp: true
+  - name: "ss-8.216.18.170-5555"
+    type: "ss"
+    server: "8.216.18.170"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "ss-47.74.9.21-5555"
+    type: "ss"
+    server: "47.74.9.21"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "ss-8.216.9.190-5555"
+    type: "ss"
+    server: "8.216.9.190"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "ss-82.38.31.162-443"
+    type: "ss"
+    server: "82.38.31.162"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "ss-13.39.242.163-443"
+    type: "ss"
+    server: "13.39.242.163"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
   - name: "vless-91.107.181.45-47936"
     type: "vless"
     server: "91.107.181.45"
