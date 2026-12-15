@@ -1,12 +1,12 @@
 {
-  "built_at": "2026-12-15 16:50:08",
-  "count": 2023,
+  "built_at": "2026-12-15 17:48:46",
+  "count": 2162,
   "types": {
-    "hysteria2": 74,
-    "vmess": 131,
-    "vless": 1390,
-    "ss": 367,
-    "trojan": 58,
+    "hysteria2": 82,
+    "vmess": 157,
+    "vless": 1478,
+    "ss": 380,
+    "trojan": 62,
     "tuic": 3
   }
 }
