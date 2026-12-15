@@ -2029,3 +2029,4 @@ vless://cdb5ab76-8610-45d9-b22d-dbb351e2b135@5.161.29.23:443?type=tcp&flow=xtls-
 vless://43da38b6-16fa-47ee-a872-c225f6d7121c@104.16.241.213:443?type=ws&security=tls&sni=senflarelink-node-ds9ppr.pages.dev&fp=chrome&path=%2F&host=senflarelink-node-ds9ppr.pages.dev#vless-104.16.241.213-443
 vless://0f82ba4b-3a55-468d-bb89-ec2e25e21699@y1.xxd-8.ccwu.cc:443?type=xhttp&security=tls&sni=y1.xxd-8.ccwu.cc&fp=android#vless-y1.xxd-8.ccwu.cc-443
 vless://f85fb287-993c-483e-aff8-88121ee60c6c@3a6226aa.baiduapk.cn:443?type=xhttp&flow=xtls-rprx-vision&security=tls&sni=34d3d326.m3u8.awdhhc.pay.cfcndns.pp.ua&fp=chrome#vless-3a6226aa.baiduapk.cn-443
+vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?type=tcp&flow=xtls-rprx-vision&security=reality&sni=pl.galacticworld.online&fp=chrome&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4#vless-150.241.87.52-443
