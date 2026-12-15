@@ -19927,6 +19927,18 @@ proxies:
     tls: true
     servername: "85bcb27e.m3u8.awdhha.pay.cfcndns.pp.ua"
     network: "xhttp"
+  - name: "vless-da1c91t.es2.hopnode.icu-443"
+    type: "vless"
+    server: "da1c91t.es2.hopnode.icu"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "da1c91t.es2.hopnode.icu"
+    reality-opts: {"public-key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ", "short-id": "495b02e4ce9bacd3"}
+    network: "raw"
   - name: "vless-lay-prairie-corporation-lines.trycloudflare.com-443"
     type: "vless"
     server: "lay-prairie-corporation-lines.trycloudflare.com"
