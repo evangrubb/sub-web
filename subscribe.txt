@@ -2076,3 +2076,4 @@ vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?type=ws&security=
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.50.179.16:52014?type=tcp&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#vless-64.50.179.16-52014
 vless://49788819-8727-41dc-8b9d-221e45e8ef3c@172.67.74.177:443?type=ws&security=tls&sni=youtube-the-user1980ai.894565.xyz&fp=chrome&path=%2Fyoutube-user1980ai&host=youtube-the-user1980ai.894565.xyz#vless-172.67.74.177-443
 ss://aes-256-gcm%3AZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O%2Ba2iwN4%3D@123.31.38.177:19999#ss-123.31.38.177-19999
+vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?type=tcp&flow=xtls-rprx-vision&security=reality&sni=pl.galacticworld.online&fp=chrome&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4#vless-150.241.87.52-443
