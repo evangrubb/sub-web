@@ -22308,3 +22308,15 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "vless-109.66.98.59-443 #3"
+    type: "vless"
+    server: "109.66.98.59"
+    port: 443
+    uuid: "6f5d3854-6509-4f10-8518-5df553058f2c"
+    udp: true
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
+    tls: true
+    servername: "e9cc2et.se-p1.hopnode.icu"
+    reality-opts: {"public-key": "I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc", "short-id": "174f04d72624a174"}
+    network: "tcp"
