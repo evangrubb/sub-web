@@ -1,11 +1,11 @@
 {
-  "built_at": "2026-12-16 15:45:30",
-  "count": 2259,
+  "built_at": "2026-12-16 16:38:10",
+  "count": 2252,
   "types": {
-    "hysteria2": 81,
-    "vless": 1413,
-    "vmess": 273,
-    "ss": 418,
+    "hysteria2": 80,
+    "vless": 1411,
+    "vmess": 277,
+    "ss": 410,
     "trojan": 71,
     "tuic": 3
   }
