@@ -2529,4 +2529,5 @@ ss://aes-256-gcm%3AZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O%2Ba2iwN4%3D@162.251.62.3
 ss://aes-256-gcm%3AZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O%2Ba2iwN4%3D@45.86.49.9:19999#ss-45.86.49.9-19999
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.64.138.146:52014?type=tcp&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#vless-38.64.138.146-52014
 vmess://eyJ2IjogIjIiLCAicHMiOiAidm1lc3MtMTYyLjI1MS42MS4xNi0xMjcwIiwgImFkZCI6ICIxNjIuMjUxLjYxLjE2IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogIiIsICJmcCI6ICIifQ
-ss://aes-256-gcm%3AZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O%2Ba2iwN4%3D@202.50.253.27:2999#ss-202.50.253.27-2999
+ss://aes-256-gcm%3AZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O%2Ba2iwN4%3D@93.177.115.9:19999#ss-93.177.115.9-19999
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?type=tcp&security=reality&sni=8d3887t.nl25.h1clayd.shop&fp=chrome&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c#vless-212.2.39.52-443
