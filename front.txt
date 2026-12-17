@@ -23064,6 +23064,24 @@ proxies:
     tls: true
     servername: ""
     network: "tcp"
+  - name: "vless-188.114.97.6-443 #6"
+    type: "vless"
+    server: "188.114.97.6"
+    port: 443
+    uuid: "87c467e9-f0af-4b03-8fbd-65fd375d3a26"
+    udp: true
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "pmpmppm.pages.dev"
+    network: "ws"
+    ws-opts: {"path": "/?ed=2048", "headers": {"Host": "pmpmppm.pages.dev"}}
+  - name: "ss-93.177.115.9-19999"
+    type: "ss"
+    server: "93.177.115.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "ss-93.177.115.81-19999"
     type: "ss"
     server: "93.177.115.81"
@@ -23071,9 +23089,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vless-64.204.147.241-52014"
+  - name: "vless-202.50.253.106-52014"
     type: "vless"
-    server: "64.204.147.241"
+    server: "202.50.253.106"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -23082,15 +23100,4 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
-    network: "tcp"
-  - name: "vmess-202.50.253.33-11371"
-    type: "vmess"
-    server: "202.50.253.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
     network: "tcp"
