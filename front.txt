@@ -402,6 +402,17 @@ proxies:
     servername: "ld.223350.xyz"
     network: "ws"
     ws-opts: {"path": "/", "headers": {"Host": "ld.223350.xyz"}}
+  - name: "vless-cf.090227.xyz-443"
+    type: "vless"
+    server: "cf.090227.xyz"
+    port: 443
+    uuid: "eeb6823c-b926-4ea2-866a-5542edd26e59"
+    udp: true
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "t1s1.rittbo.kdns.fr"
+    network: "ws"
+    ws-opts: {"path": "/", "headers": {"Host": "t1s1.rittbo.kdns.fr"}}
   - name: "vless-162.159.10.87-443"
     type: "vless"
     server: "162.159.10.87"
@@ -536,6 +547,27 @@ proxies:
     udp: true
     network: "ws"
     ws-opts: {"path": "/", "headers": {"Host": "d2pwbkmfr5lxa4.cloudfront.net"}}
+  - name: "vless-199.232.78.159-443"
+    type: "vless"
+    server: "199.232.78.159"
+    port: 443
+    uuid: "6e2e03e2-4f66-479a-a186-a34d66ca8c91"
+    udp: true
+    client-fingerprint: "chrome"
+    tls: true
+    servername: "ssl.fastly.com"
+    network: "ws"
+    ws-opts: {"path": "/TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER,TELEGRAM_NUFiLTER?ed=2053", "headers": {"Host": "pan11.global.ssl.fastly.net"}}
+  - name: "vless-217.60.193.1-443"
+    type: "vless"
+    server: "217.60.193.1"
+    port: 443
+    uuid: "5c192fd7-ef98-4112-a20c-129108fcd7e9"
+    udp: true
+    client-fingerprint: "firefox"
+    tls: true
+    servername: "ddc-akn.astralweb.tech"
+    network: "tcp"
   - name: "vless-3.170.185.91-80"
     type: "vless"
     server: "3.170.185.91"
@@ -10829,35 +10861,4 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     reality-opts: {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}
-    network: "tcp"
-  - name: "vmess-193.108.119.87-1270"
-    type: "vmess"
-    server: "193.108.119.87"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
-    network: "tcp"
-  - name: "vmess-149.88.23.202-18000"
-    type: "vmess"
-    server: "149.88.23.202"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: "tcp"
-  - name: "vmess-178.83.96.15-11371"
-    type: "vmess"
-    server: "178.83.96.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    servername: "xmfhlpy.com"
     network: "tcp"
