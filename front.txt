@@ -5451,17 +5451,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     network: "tcp"
-  - name: "vless-172.67.163.79-2087"
-    type: "vless"
-    server: "172.67.163.79"
-    port: 2087
-    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
-    udp: true
-    client-fingerprint: "chrome"
-    tls: true
-    servername: "ahmad99hoseini.pages.dev"
-    network: "ws"
-    ws-opts: {"path": "/", "headers": {"Host": "ahmad99hoseini.pages.dev"}}
   - name: "vless-216.122.186.43-52014"
     type: "vless"
     server: "216.122.186.43"
@@ -10957,3 +10946,14 @@ proxies:
     servername: "wallweb4.pages.dev"
     network: "ws"
     ws-opts: {"path": "/", "headers": {"Host": "wallweb4.pages.dev"}}
+  - name: "vmess-67.220.74.148-1270"
+    type: "vmess"
+    server: "67.220.74.148"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "xmfhlpy.com"
+    network: "tcp"
