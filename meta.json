@@ -1,140 +1,154 @@
 {
-  "built_at": "2026-12-25 17:18:14",
-  "count": 109,
+  "built_at": "2026-12-25 18:23:00",
+  "count": 92,
   "types": {
-    "hysteria2": 2,
-    "ss": 12,
-    "vless": 44,
-    "vmess": 51
+    "hysteria2": 3,
+    "ss": 22,
+    "tuic": 1,
+    "vless": 33,
+    "vmess": 33
   },
   "active_pool": "a",
   "pools": {
     "a": {
-      "count": 109,
+      "count": 92,
       "types": {
-        "hysteria2": 2,
-        "ss": 12,
-        "vless": 44,
-        "vmess": 51
-      },
-      "countries": {
-        "AT": 1,
-        "BE": 1,
-        "CA": 4,
-        "CO": 1,
-        "DE": 2,
-        "FR": 3,
-        "GB": 5,
-        "IT": 1,
-        "JP": 3,
-        "NL": 2,
-        "SE": 1,
-        "SG": 2,
-        "US": 55,
-        "XX": 28
-      },
-      "tiers": {
-        "0": 3,
-        "1": 2,
-        "3": 76,
-        "4": 28
-      },
-      "min_delay": 783,
-      "median_delay": 1918
-    },
-    "b": {
-      "count": 109,
-      "types": {
-        "hysteria2": 1,
-        "ss": 11,
+        "hysteria2": 3,
+        "ss": 22,
         "tuic": 1,
-        "vless": 43,
-        "vmess": 53
+        "vless": 33,
+        "vmess": 33
       },
       "countries": {
         "CA": 4,
-        "DE": 4,
-        "FR": 3,
-        "GB": 6,
-        "HK": 1,
-        "JP": 2,
-        "NL": 3,
-        "SE": 2,
-        "SG": 2,
-        "US": 55,
-        "XX": 27
-      },
-      "tiers": {
-        "0": 2,
-        "1": 3,
-        "3": 77,
-        "4": 27
-      },
-      "min_delay": 801,
-      "median_delay": 1927
-    },
-    "c": {
-      "count": 107,
-      "types": {
-        "hysteria2": 2,
-        "ss": 8,
-        "tuic": 1,
-        "vless": 44,
-        "vmess": 52
-      },
-      "countries": {
-        "BE": 1,
-        "CA": 4,
-        "DE": 2,
-        "FR": 4,
+        "CH": 1,
+        "DE": 5,
+        "FR": 2,
         "GB": 4,
         "IT": 1,
-        "JP": 2,
+        "JP": 3,
+        "KR": 2,
+        "MX": 1,
         "NL": 4,
-        "SE": 2,
-        "SG": 2,
-        "US": 54,
-        "XX": 27
+        "NP": 1,
+        "SG": 4,
+        "US": 50,
+        "XX": 10
       },
       "tiers": {
-        "0": 2,
-        "1": 2,
-        "3": 76,
-        "4": 27
+        "0": 5,
+        "1": 4,
+        "2": 1,
+        "3": 72,
+        "4": 10
       },
-      "min_delay": 768,
-      "median_delay": 1920
+      "min_delay": 734,
+      "median_delay": 1685
+    },
+    "b": {
+      "count": 91,
+      "types": {
+        "hysteria2": 2,
+        "ss": 22,
+        "tuic": 1,
+        "vless": 32,
+        "vmess": 34
+      },
+      "countries": {
+        "AU": 1,
+        "BR": 1,
+        "CA": 4,
+        "DE": 6,
+        "FR": 2,
+        "GB": 4,
+        "IT": 1,
+        "JP": 3,
+        "KR": 2,
+        "MX": 1,
+        "NL": 2,
+        "SE": 1,
+        "SG": 4,
+        "US": 49,
+        "XX": 10
+      },
+      "tiers": {
+        "0": 5,
+        "1": 4,
+        "2": 1,
+        "3": 71,
+        "4": 10
+      },
+      "min_delay": 644,
+      "median_delay": 1659
+    },
+    "c": {
+      "count": 91,
+      "types": {
+        "hysteria2": 2,
+        "ss": 23,
+        "tuic": 1,
+        "vless": 36,
+        "vmess": 29
+      },
+      "countries": {
+        "CA": 4,
+        "DE": 6,
+        "FR": 1,
+        "GB": 4,
+        "IT": 1,
+        "JP": 3,
+        "KR": 1,
+        "LV": 1,
+        "MX": 1,
+        "NL": 3,
+        "SE": 1,
+        "SG": 5,
+        "US": 50,
+        "XX": 10
+      },
+      "tiers": {
+        "0": 4,
+        "1": 5,
+        "3": 72,
+        "4": 10
+      },
+      "min_delay": 622,
+      "median_delay": 1669
     }
   },
-  "total_count": 325,
+  "total_count": 274,
   "total_types": {
-    "hysteria2": 5,
-    "ss": 31,
-    "tuic": 2,
-    "vless": 131,
-    "vmess": 156
+    "hysteria2": 7,
+    "ss": 67,
+    "tuic": 3,
+    "vless": 101,
+    "vmess": 96
   },
   "country_counts": {
-    "AT": 1,
-    "BE": 2,
+    "AU": 1,
+    "BR": 1,
     "CA": 12,
-    "CO": 1,
-    "DE": 8,
-    "FR": 10,
-    "GB": 15,
-    "HK": 1,
-    "IT": 2,
-    "JP": 7,
+    "CH": 1,
+    "DE": 17,
+    "FR": 5,
+    "GB": 12,
+    "IT": 3,
+    "JP": 9,
+    "KR": 5,
+    "LV": 1,
+    "MX": 3,
     "NL": 9,
-    "SE": 5,
-    "SG": 6,
-    "US": 164,
-    "XX": 82
+    "NP": 1,
+    "SE": 2,
+    "SG": 13,
+    "US": 149,
+    "XX": 30
   },
   "tier_counts": {
-    "0": 7,
-    "1": 7,
-    "3": 229,
-    "4": 82
+    "0": 14,
+    "1": 13,
+    "2": 2,
+    "3": 215,
+    "4": 30
   }
 }
