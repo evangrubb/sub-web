@@ -1,137 +1,138 @@
 {
-  "built_at": "2026-12-26 19:17:48",
-  "count": 71,
+  "built_at": "2026-12-26 20:20:19",
+  "count": 119,
   "types": {
-    "hysteria2": 2,
-    "ss": 19,
-    "vless": 23,
-    "vmess": 27
+    "hysteria2": 1,
+    "ss": 29,
+    "vless": 44,
+    "vmess": 45
   },
   "active_pool": "a",
   "pools": {
     "a": {
-      "count": 71,
-      "types": {
-        "hysteria2": 2,
-        "ss": 19,
-        "vless": 23,
-        "vmess": 27
-      },
-      "countries": {
-        "CA": 1,
-        "DE": 2,
-        "FR": 2,
-        "GB": 1,
-        "IT": 1,
-        "JP": 1,
-        "NL": 1,
-        "SE": 2,
-        "SG": 2,
-        "US": 31,
-        "XX": 27
-      },
-      "tiers": {
-        "0": 1,
-        "1": 2,
-        "3": 41,
-        "4": 27
-      },
-      "min_delay": 608,
-      "median_delay": 1827
-    },
-    "b": {
-      "count": 71,
+      "count": 119,
       "types": {
         "hysteria2": 1,
-        "ss": 20,
-        "vless": 23,
-        "vmess": 27
+        "ss": 29,
+        "vless": 44,
+        "vmess": 45
       },
       "countries": {
-        "AE": 1,
-        "CA": 2,
-        "CH": 1,
+        "CA": 3,
         "DE": 2,
         "FR": 1,
+        "GB": 3,
         "IT": 1,
-        "JP": 1,
-        "NL": 1,
-        "SE": 1,
-        "SG": 2,
-        "US": 31,
-        "XX": 27
+        "JP": 2,
+        "MX": 1,
+        "NL": 3,
+        "PH": 1,
+        "SG": 1,
+        "US": 36,
+        "XX": 65
       },
       "tiers": {
-        "0": 1,
-        "1": 2,
-        "3": 41,
-        "4": 27
+        "0": 2,
+        "1": 1,
+        "2": 1,
+        "3": 50,
+        "4": 65
       },
-      "min_delay": 637,
-      "median_delay": 1846
+      "min_delay": 692,
+      "median_delay": 2224
+    },
+    "b": {
+      "count": 118,
+      "types": {
+        "hysteria2": 1,
+        "ss": 29,
+        "vless": 45,
+        "vmess": 43
+      },
+      "countries": {
+        "CA": 4,
+        "CO": 1,
+        "DE": 2,
+        "GB": 4,
+        "JP": 2,
+        "MX": 1,
+        "NL": 2,
+        "SE": 1,
+        "SG": 1,
+        "US": 35,
+        "XX": 65
+      },
+      "tiers": {
+        "0": 2,
+        "1": 1,
+        "3": 50,
+        "4": 65
+      },
+      "min_delay": 755,
+      "median_delay": 2207
     },
     "c": {
-      "count": 71,
+      "count": 118,
       "types": {
-        "hysteria2": 3,
-        "ss": 19,
-        "vless": 22,
-        "vmess": 27
+        "hysteria2": 1,
+        "ss": 28,
+        "tuic": 1,
+        "vless": 45,
+        "vmess": 43
       },
       "countries": {
-        "BE": 1,
-        "BR": 1,
-        "CA": 1,
+        "CA": 5,
         "DE": 2,
         "FR": 1,
-        "GB": 1,
-        "NL": 2,
-        "NZ": 1,
+        "GB": 2,
+        "IT": 1,
+        "JP": 2,
+        "MX": 1,
+        "NL": 1,
         "SE": 1,
-        "SG": 2,
-        "US": 31,
-        "XX": 27
+        "SG": 1,
+        "US": 36,
+        "XX": 65
       },
       "tiers": {
-        "1": 2,
-        "2": 1,
-        "3": 41,
-        "4": 27
+        "0": 2,
+        "1": 1,
+        "3": 50,
+        "4": 65
       },
-      "min_delay": 627,
-      "median_delay": 1825
+      "min_delay": 723,
+      "median_delay": 2221
     }
   },
-  "total_count": 213,
+  "total_count": 355,
   "total_types": {
-    "hysteria2": 6,
-    "ss": 58,
-    "vless": 68,
-    "vmess": 81
+    "hysteria2": 3,
+    "ss": 86,
+    "tuic": 1,
+    "vless": 134,
+    "vmess": 131
   },
   "country_counts": {
-    "AE": 1,
-    "BE": 1,
-    "BR": 1,
-    "CA": 4,
-    "CH": 1,
+    "CA": 12,
+    "CO": 1,
     "DE": 6,
-    "FR": 4,
-    "GB": 2,
+    "FR": 2,
+    "GB": 9,
     "IT": 2,
-    "JP": 2,
-    "NL": 4,
-    "NZ": 1,
-    "SE": 4,
-    "SG": 6,
-    "US": 93,
-    "XX": 81
+    "JP": 6,
+    "MX": 3,
+    "NL": 6,
+    "PH": 1,
+    "SE": 2,
+    "SG": 3,
+    "US": 107,
+    "XX": 195
   },
   "tier_counts": {
-    "0": 2,
-    "1": 6,
+    "0": 6,
+    "1": 3,
     "2": 1,
-    "3": 123,
-    "4": 81
+    "3": 150,
+    "4": 195
   }
 }
